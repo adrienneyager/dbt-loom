@@ -244,6 +244,7 @@ class ManifestLoader:
         """Load a manifest dictionary from Paradime."""
         paradime_client = ParadimeClient(
             schedule_name=config.schedule_name,
+            schedule_slug=config.schedule_slug,
             api_key=config.api_key,
             api_secret=config.api_secret,
             api_endpoint=config.api_endpoint,

@@ -170,8 +170,12 @@ manifests:
       api_secret: <YOUR PARADIME API SECRET>
       api_endpoint: <PARADIME API ENDPOINT>
 
-      # The name of the Paradime Bolt schedule to fetch artifacts from.
+      # The Paradime Bolt schedule to fetch artifacts from. Provide exactly one of
+      # `schedule_name` or `schedule_slug`. Schedule names are not guaranteed to be
+      # unique, so prefer the slug when it is available. Fetching by slug requires a
+      # version of paradime-io that supports it (5.8.0 or newer).
       schedule_name: <YOUR PARADIME SCHEDULE NAME>
+      # schedule_slug: <YOUR PARADIME SCHEDULE SLUG>
 
       # (Optional) The index of the command to fetch the artifact from. If not provided,
       # it will search through all commands in the schedule run starting from the last command.
