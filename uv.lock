@@ -538,7 +538,7 @@ requires-dist = [
     { name = "dbt-core", specifier = ">=1.6.0,<1.13.0" },
     { name = "google-auth", specifier = ">=2.40.3" },
     { name = "google-cloud-storage", specifier = ">=2.13.0,<4" },
-    { name = "paradime-io", specifier = ">=4.11.0,<5" },
+    { name = "paradime-io", specifier = ">=4.11.0,<7" },
     { name = "requests", specifier = ">=2.31.0,<3" },
     { name = "types-networkx", specifier = ">=3.2.1.20240313,<4" },
     { name = "types-pyyaml", specifier = ">=6.0.12.12,<7" },
